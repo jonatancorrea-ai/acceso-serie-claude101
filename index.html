@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Serie Claude 101 ⚡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --bg:#f7f7f7;
+  --text:#0f071e;
+  --accent:#7c3aed;
+  --card:#ffffff;
+  --border:rgba(15,7,30,0.08);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Poppins',sans-serif;
+  overflow-x:hidden;
+  position:relative;
+}
+
+/* Fondo premium */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:
+  radial-gradient(circle at top left,
+  rgba(124,58,237,.16),
+  transparent 40%),
+  radial-gradient(circle at bottom right,
+  rgba(124,58,237,.12),
+  transparent 45%);
+  pointer-events:none;
+  z-index:-1;
+}
+
+.container{
+  width:min(92%,720px);
+  margin:auto;
+  padding:28px 0 24px;
+}
+
+/* HERO */
+
+.hero{
+  text-align:center;
+  padding:20px 0 10px;
+}
+
+.badge{
+  display:inline-block;
+  padding:8px 14px;
+  border-radius:999px;
+  background:rgba(124,58,237,.08);
+  color:var(--accent);
+  font-weight:700;
+  font-size:.82rem;
+  margin-bottom:18px;
+}
+
+h1{
+  font-size:clamp(2rem,6vw,3.3rem);
+  line-height:1.05;
+  letter-spacing:-1.2px;
+  margin-bottom:12px;
+}
+
+.subtitle{
+  font-size:1.08rem;
+  font-weight:600;
+  margin-bottom:14px;
+}
+
+.hero p{
+  max-width:620px;
+  margin:auto;
+  opacity:.8;
+  line-height:1.7;
+}
+
+/* SECTION */
+
+.section{
+  padding:18px 0;
+}
+
+.card{
+  background:rgba(255,255,255,.65);
+  backdrop-filter:blur(12px);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:24px;
+}
+
+h2{
+  font-size:1.4rem;
+  margin-bottom:14px;
+  letter-spacing:-0.5px;
+}
+
+.card p{
+  line-height:1.8;
+  opacity:.82;
+}
+
+/* BUTTON */
+
+.center{
+  text-align:center;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:16px 24px;
+  border-radius:16px;
+  text-decoration:none;
+  font-weight:700;
+  color:#fff;
+  background:linear-gradient(
+  135deg,
+  #7c3aed,
+  #5b21b6
+  );
+  box-shadow:
+  0 10px 30px rgba(124,58,237,.25);
+  transition:.25s ease;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+}
+
+.btn-main{
+  font-size:1rem;
+}
+
+/* CTA */
+
+.cta{
+  text-align:center;
+  padding:32px 10px;
+}
+
+.cta h2{
+  margin-bottom:10px;
+}
+
+.cta p{
+  opacity:.8;
+  margin-bottom:18px;
+}
+
+/* FOOTER */
+
+.footer{
+  text-align:center;
+  padding:12px 8px;
+  font-size:10px;
+  opacity:.65;
+  white-space:nowrap;
+}
+
+/* REVEAL */
+
+.reveal{
+  opacity:0;
+  transform:translateY(20px);
+  transition:.6s ease;
+}
+
+.reveal.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HERO -->
+
+<section class="hero reveal">
+
+<div class="badge">
+SERIE CLAUDE 101 ⚡
+</div>
+
+<h1>
+Domina Claude paso a paso, sin tecnicismos.
+</h1>
+
+<p>
+Accede a toda la serie de videos donde aprenderás a utilizar Claude de forma práctica, simplificada y aplicada a tu proyecto, marca o negocio.
+</p>
+
+</section>
+
+<!-- QUE ES -->
+
+<section class="section reveal">
+
+<div class="card">
+
+<h2>¿Qué es Claude 101?</h2>
+
+<p>
+Claude 101 es una serie diseñada para ayudarte a comprender y aprovechar Claude desde cero.
+A lo largo de los episodios aprenderás a configurar Claude correctamente, organizar proyectos, conectar herramientas, utilizar funciones avanzadas y aplicar todo lo aprendido a casos reales.
+Todo explicado paso a paso y sin asumir conocimientos previos.
+</p>
+
+</div>
+
+</section>
+
+<!-- BOTON PRINCIPAL -->
+
+<section class="section center reveal">
+
+<a
+class="btn btn-main"
+href="https://github.com/jonatancorrea-ai/serie-claude-101-recursos#-episodios-de-claude-101-de-novato-a-experto-"
+target="_blank">
+▶ VER SERIE COMPLETA </a>
+
+</section>
+
+<!-- CTA -->
+
+<div class="cta reveal">
+
+<h2>
+¿Tienes una idea y quieres construir algo con IA?
+</h2>
+
+<p>
+Reserva una llamada gratuita conmigo y juntos lo haremos realidad.
+</p>
+
+<a
+class="btn"
+href="https://cal.com/jonatancorrea/smartmeet"
+target="_blank">
+RESERVAR LLAMADA </a>
+
+</div>
+
+<div class="footer">
+Creado por Jonatan Correa · Consultor y Divulgador IA · 2026
+</div>
+
+</div>
+
+<script>
+
+const els=document.querySelectorAll('.reveal');
+
+const obs=new IntersectionObserver((entries)=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+},{threshold:0.12});
+
+els.forEach(el=>obs.observe(el));
+
+</script>
+
+</body>
+</html>
